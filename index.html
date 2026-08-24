@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sensor Trust AI — Water Network Monitoring</title>
+    
+    <!-- ربط ملف التنسيقات -->
+    <link rel="stylesheet" href="style.css" />
+    
+    <!-- مكتبة الأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+    <div id="app">
+        <!-- القائمة الجانبية -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-icon"><i class="fas fa-shield-alt"></i></div>
+                <div>
+                    <div class="logo-title">Sensor Trust AI</div>
+                    <div class="logo-subtitle">Water Network</div>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <button class="nav-item active" data-view="overview"><i class="fas fa-home"></i> Overview</button>
+                <button class="nav-item" data-view="network"><i class="fas fa-network-wired"></i> Network Map</button>
+                <button class="nav-item" data-view="pumps"><i class="fas fa-bolt"></i> Pumps</button>
+                <button class="nav-item" data-view="valves"><i class="fas fa-cogs"></i> Valves</button>
+                <button class="nav-item" data-view="tanks"><i class="fas fa-water"></i> Tanks</button>
+                <button class="nav-item" data-view="quality"><i class="fas fa-vial"></i> Quality</button>
+                <button class="nav-item" data-view="sensors"><i class="fas fa-microchip"></i> Sensors</button>
+                <button class="nav-item" data-view="scenarios"><i class="fas fa-clipboard-check"></i> Scenarios</button>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="trust-status">
+                    <p>System Status</p>
+                    <div class="status-indicator">
+                        <div class="status-dot"></div>
+                        <span>All Systems Normal</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- طبقة تعتيم الموبايل -->
+        <div class="mobile-overlay hidden" id="mobileOverlay"></div>
+
+        <!-- المحتوى الرئيسي -->
+        <main class="main-content">
+            <!-- هيدر الموبايل -->
+            <div class="mobile-header">
+                <button class="menu-btn" id="menuToggle"><i class="fas fa-bars"></i></button>
+                <div class="mobile-logo"><i class="fas fa-shield-alt"></i> Sensor Trust AI</div>
+                <div style="width: 32px;"></div> 
+            </div>
+
+            <!-- منطقة المحتوى -->
+            <div class="content-area" id="contentArea">
+                <!-- سيتم رسم المحتوى هنا بواسطة الجافاسكريبت -->
+            </div>
+        </main>
+    </div>
+
+    <!-- ربط ملف الجافاسكريبت في نهاية الصفحة -->
+    <script src="script.js"></script>
+</body>
+</html>
